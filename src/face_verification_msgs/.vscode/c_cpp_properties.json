@@ -1,0 +1,25 @@
+{
+  "configurations": [
+    {
+      "browse": {
+        "databaseFilename": "${default}",
+        "limitSymbolsToIncludedHeaders": false
+      },
+      "includePath": [
+        "/home/florin/ros2_ws/install/camera_acces/include/**",
+        "/opt/ros/jazzy/include/**",
+        "/home/florin/ros2_ws/src/camera_acces/include/**",
+        "/home/florin/ros2_ws/src/face_verification_msgs/include/**",
+        "/home/florin/ros2_ws/src/monitoring_camera/include/**",
+        "/home/florin/ros2_ws/src/qtros2/include/**",
+        "/usr/include/**"
+      ],
+      "name": "ROS",
+      "intelliSenseMode": "gcc-x64",
+      "compilerPath": "/usr/bin/gcc",
+      "cStandard": "gnu11",
+      "cppStandard": "c++14"
+    }
+  ],
+  "version": 4
+}

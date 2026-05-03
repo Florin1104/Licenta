@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>qtros2</name>
+  <version>0.0.0</version>
+  <description>Qt/QML GUI for ROS2 home security system</description>
+
+  <maintainer email="you@todo.todo">you</maintainer>
+  <license>Apache-2.0</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <depend>rclcpp</depend>
+  <depend>face_verification_msgs</depend>
+  <depend>std_srvs</depend>
+
+  <depend>sensor_msgs</depend>
+  <depend>cv_bridge</depend>
+  <depend>opencv</depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

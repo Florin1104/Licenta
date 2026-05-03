@@ -1,0 +1,10 @@
+<RCC>
+  <qresource prefix="/qml">
+    <file>Main.qml</file>
+    <file>UserPage.qml</file>
+    <file>CamerasPage.qml</file>
+    <file>AdminLogin.qml</file>
+    <file>AdminDashboard.qml</file>
+    <file>CameraTuningAdmin.qml</file>
+  </qresource>
+</RCC>

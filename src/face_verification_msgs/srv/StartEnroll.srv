@@ -1,0 +1,6 @@
+string name
+string role
+int32 num_samples
+---
+bool success
+string message
